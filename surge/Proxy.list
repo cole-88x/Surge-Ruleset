@@ -232,17 +232,12 @@ DOMAIN-SUFFIX,maps.uberinternal.com
 DOMAIN-SUFFIX,ubereats.com
 DOMAIN-SUFFIX,lemon8-app.com
 DOMAIN-SUFFIX,tiktokcdn.com
-DOMAIN-SUFFIX,foxsports.com
 DOMAIN-SUFFIX,foxsportsgo.com
 DOMAIN-SUFFIX,foxsports-fan.awsevents.com
-DOMAIN-SUFFIX,foxdcg.com
-DOMAIN-SUFFIX,tiktok.com
 DOMAIN-SUFFIX,tiktokv.com
 DOMAIN-SUFFIX,ttwstatic.com
 DOMAIN-SUFFIX,muscdn.com
-DOMAIN-SUFFIX,byteoversea.com
 DOMAIN-SUFFIX,vcs-s.byteintlapi.com
-DOMAIN-SUFFIX,p16-flow-sign-sg.ibyteimg.com
 DOMAIN-SUFFIX,gowishapp.com
 DOMAIN-SUFFIX,whatnot.com
 DOMAIN-SUFFIX,cottonbureau.com
@@ -261,7 +256,6 @@ DOMAIN-SUFFIX,amazon.fr
 DOMAIN-SUFFIX,amazon.it
 DOMAIN-SUFFIX,amazon.es
 DOMAIN-SUFFIX,amazon.com.mx
-DOMAIN-SUFFIX,m.media-amazon.com
 DOMAIN-SUFFIX,static.siege-amazon.com
 DOMAIN-SUFFIX,sellercentral.amazon.in
 DOMAIN-SUFFIX,sellercentral.amazon.ae
@@ -303,7 +297,6 @@ DOMAIN-SUFFIX,lyftapi.com
 DOMAIN-SUFFIX,spotify.com
 DOMAIN-SUFFIX,spotifycdn.com
 DOMAIN-SUFFIX,scdn.co
-DOMAIN-SUFFIX,pscdn.co
 DOMAIN-SUFFIX,spotify-everywhere.com
 DOMAIN-SUFFIX,spotifycharts.com
 DOMAIN-SUFFIX,roku.com
@@ -472,7 +465,6 @@ DOMAIN-SUFFIX,espncdn.com
 DOMAIN-SUFFIX,espn.net
 DOMAIN-SUFFIX,espnplus.com
 DOMAIN-SUFFIX,espn.go.com
-DOMAIN-SUFFIX,bamgrid.com
 DOMAIN-SUFFIX,waze.com
 DOMAIN-SUFFIX,waze-events.com
 DOMAIN-SUFFIX,wazeopendata.com
@@ -579,9 +571,6 @@ DOMAIN-SUFFIX,sstatic.net
 DOMAIN-SUFFIX,stackoverflow.blog
 DOMAIN-SUFFIX,dev.to
 DOMAIN-SUFFIX,forem.com
-DOMAIN-SUFFIX,cursor.com
-DOMAIN-SUFFIX,authenticate.cursor.sh
-DOMAIN-SUFFIX,cursor-cdn.com
 DOMAIN-SUFFIX,anysphere.inc
 DOMAIN-SUFFIX,codeberg.org
 DOMAIN-SUFFIX,codeberg.page
@@ -647,7 +636,6 @@ DOMAIN-SUFFIX,sanity.market
 DOMAIN-SUFFIX,supabase.com
 DOMAIN-SUFFIX,supabase.co
 DOMAIN-SUFFIX,supabase.io
-DOMAIN-SUFFIX,firebase.google.com
 DOMAIN-SUFFIX,firebaseapp.com
 DOMAIN-SUFFIX,web.app
 DOMAIN-SUFFIX,firebaseio.com
@@ -972,14 +960,11 @@ DOMAIN-SUFFIX,media.s-bol.com
 DOMAIN-SUFFIX,img.wfrcdn.com
 DOMAIN-SUFFIX,kaufland.de
 DOMAIN-SUFFIX,rakuten.fr
-DOMAIN-SUFFIX,api.rakuten.tv
-DOMAIN-SUFFIX,img.rakuten.tv
 DOMAIN-SUFFIX,hbx.com
 DOMAIN-SUFFIX,static.hbxcdn.com
 DOMAIN-SUFFIX,img.hbxcdn.com
 DOMAIN-SUFFIX,shoplazza.com
 DOMAIN-SUFFIX,myshoplazza.com
-DOMAIN-SUFFIX,quora.com
 DOMAIN-SUFFIX,tumblr.com
 DOMAIN-SUFFIX,wikipedia.org
 DOMAIN-SUFFIX,wikimedia.org
@@ -987,8 +972,6 @@ DOMAIN-SUFFIX,mediawiki.org
 DOMAIN-SUFFIX,translatewiki.net
 DOMAIN-SUFFIX,wmfusercontent.org
 DOMAIN-SUFFIX,ccc.de
-DOMAIN-SUFFIX,skype.com
-DOMAIN-SUFFIX,msn.com
 DOMAIN-SUFFIX,efnet.org
 DOMAIN-SUFFIX,libera.chat
 DOMAIN-SUFFIX,dal.net
@@ -1009,7 +992,6 @@ DOMAIN-SUFFIX,yimg.jp
 DOMAIN-SUFFIX,aim.com
 DOMAIN-SUFFIX,aimcdn.com
 DOMAIN-SUFFIX,ichat.com
-DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,myspace.com
 DOMAIN-SUFFIX,icq.com
 DOMAIN-SUFFIX,my.com
@@ -1057,7 +1039,6 @@ DOMAIN-SUFFIX,mail.ru
 DOMAIN-SUFFIX,fandom.com
 DOMAIN-SUFFIX,wikia.org
 DOMAIN-SUFFIX,static.wikia.nocookie.net
-DOMAIN-SUFFIX,live.com
 DOMAIN-SUFFIX,naver.com
 DOMAIN-SUFFIX,navercorp.com
 DOMAIN-SUFFIX,duckduckgo.com
@@ -1091,10 +1072,6 @@ DOMAIN-SUFFIX,yandex.st
 DOMAIN-SUFFIX,yandexcloud.net
 DOMAIN-SUFFIX,ya.ru
 DOMAIN-SUFFIX,yastatic.net
-DOMAIN-SUFFIX,bing.com
-DOMAIN-SUFFIX,bing.net
-DOMAIN-SUFFIX,bingads.microsoft.com
-DOMAIN-SUFFIX,bingapis.com
 DOMAIN-SUFFIX,bingmapsportal.com
 DOMAIN-SUFFIX,bingpreview.com
 DOMAIN-SUFFIX,rutracker.org
@@ -1161,7 +1138,6 @@ DOMAIN-SUFFIX,evernote.net
 DOMAIN-SUFFIX,evernoteapi.com
 DOMAIN-SUFFIX,flagicons.lipis.dev
 DOMAIN-SUFFIX,shots.so
-DOMAIN-SUFFIX,leonardo.ai
 DOMAIN-SUFFIX,picwish.com
 DOMAIN-SUFFIX,dlpanda.com
 DOMAIN-SUFFIX,semrush.com
@@ -1224,8 +1200,6 @@ DOMAIN-SUFFIX,tgstat.com
 DOMAIN-SUFFIX,tlgrm.eu
 DOMAIN-SUFFIX,telegramchannels.me
 DOMAIN-SUFFIX,telegram-group.com
-DOMAIN-SUFFIX,translate.googleapis.com
-DOMAIN-SUFFIX,translate.google.com
 DOMAIN-SUFFIX,nssurge.com
 DOMAIN-SUFFIX,surge-activation.com
 DOMAIN-SUFFIX,sgupd.com
@@ -1268,7 +1242,6 @@ DOMAIN-SUFFIX,mirror2.internetdownloadmanager.com
 DOMAIN-SUFFIX,mirror.internetdownloadmanager.com
 DOMAIN-SUFFIX,secure.internetdownloadmanager.com
 DOMAIN-SUFFIX,registeridm.com
-DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,similarweb.com
 DOMAIN-SUFFIX,similarweb.io
 DOMAIN-SUFFIX,ltwebstatic.com
@@ -1455,12 +1428,10 @@ DOMAIN-SUFFIX,myfonts.com
 DOMAIN-SUFFIX,cloud.typography.com
 DOMAIN-SUFFIX,akamai.com
 DOMAIN-SUFFIX,akamai.net
-DOMAIN-SUFFIX,akamaized.net
 DOMAIN-SUFFIX,akamaitechnologies.com
 DOMAIN-SUFFIX,akamaiedge.net
 DOMAIN-SUFFIX,edgekey.net
 DOMAIN-SUFFIX,edgesuite.net
-DOMAIN-SUFFIX,akadns.net
 DOMAIN-SUFFIX,akadns.com
 DOMAIN-SUFFIX,akamaicloud.net
 DOMAIN-SUFFIX,larksuite.com
@@ -1747,7 +1718,6 @@ DOMAIN-SUFFIX,static.parastorage.com
 DOMAIN-SUFFIX,staticorigin.wixstatic.com
 DOMAIN-SUFFIX,pages.parastorage.com
 DOMAIN-SUFFIX,siteassets.parastorage.com
-DOMAIN-SUFFIX,cdn.oaistatic.com
 DOMAIN-SUFFIX,assetsconfigcdn.org
 DOMAIN-SUFFIX,mktoweb.com
 DOMAIN-SUFFIX,navicat.com
@@ -2083,8 +2053,6 @@ DOMAIN-SUFFIX,xrmtoolbox.com
 DOMAIN-SUFFIX,linear.app
 DOMAIN-SUFFIX,figma.com
 DOMAIN-SUFFIX,playwright.dev
-DOMAIN-SUFFIX,playwright.azureedge.net
-DOMAIN-SUFFIX,playwright.microsoft.com
 DOMAIN-SUFFIX,jupyter.org
 DOMAIN-SUFFIX,nbviewer.org
 DOMAIN-SUFFIX,mybinder.org
@@ -2211,7 +2179,6 @@ DOMAIN-SUFFIX,rshah.org
 DOMAIN-SUFFIX,mountos.com
 DOMAIN-SUFFIX,gravatar.com
 DOMAIN-SUFFIX,worldmonitor.app
-DOMAIN-SUFFIX,recloudstream.github.io
 DOMAIN-SUFFIX,rawgithub.com
 DOMAIN-SUFFIX,githubmemory.com
 DOMAIN-SUFFIX,api.swiftgram.app
@@ -2321,11 +2288,9 @@ DOMAIN-SUFFIX,bundler.io
 DOMAIN-SUFFIX,rubycentral.org
 DOMAIN-SUFFIX,ruby.social
 DOMAIN-SUFFIX,mastodon.social
-DOMAIN-SUFFIX,dotnet.microsoft.com
 DOMAIN-SUFFIX,dot.net
 DOMAIN-SUFFIX,dotnetfoundation.org
 DOMAIN-SUFFIX,eepurl.com
-DOMAIN-SUFFIX,nuget.org
 DOMAIN-SUFFIX,plausible.io
 DOMAIN-SUFFIX,open-std.org
 DOMAIN-SUFFIX,isocpp.org
@@ -2338,7 +2303,6 @@ DOMAIN-SUFFIX,swiftpackageindexing.transistor.fm
 DOMAIN-SUFFIX,kotlinlang.org
 DOMAIN-SUFFIX,kotlinfoundation.org
 DOMAIN-SUFFIX,git-scm.com
-DOMAIN-SUFFIX,git.github.io
 DOMAIN-SUFFIX,gitforwindows.org
 DOMAIN-SUFFIX,kernel.org
 DOMAIN-SUFFIX,weblate.org
@@ -2394,9 +2358,6 @@ DOMAIN-SUFFIX,frontendmasters.com
 DOMAIN-SUFFIX,egghead.io
 DOMAIN-SUFFIX,sr.ht
 DOMAIN-SUFFIX,srht.site
-DOMAIN-SUFFIX,huggingface.co
-DOMAIN-SUFFIX,hf.co
-DOMAIN-SUFFIX,huggingfaceusercontent.com
 DOMAIN-SUFFIX,posthog.com
 DOMAIN-SUFFIX,betterstack.com
 DOMAIN-SUFFIX,betterstack.net
@@ -2656,15 +2617,8 @@ DOMAIN-SUFFIX,sectigo.com
 DOMAIN-SUFFIX,dashboard.linkgraph.com
 DOMAIN-SUFFIX,kalicube.pro
 DOMAIN-SUFFIX,yarnpkg.com
-DOMAIN-SUFFIX,battle.net
-DOMAIN-SUFFIX,blizzard.com
-DOMAIN-SUFFIX,ea.com
 DOMAIN-SUFFIX,eahelp.com
-DOMAIN-SUFFIX,origin.com
-DOMAIN-SUFFIX,epicgames.com
-DOMAIN-SUFFIX,epicgames.dev
 DOMAIN-SUFFIX,epicgamescdn.com
-DOMAIN-SUFFIX,unrealengine.com
 DOMAIN-SUFFIX,garena.com
 DOMAIN-SUFFIX,garena.sg
 DOMAIN-SUFFIX,garena.co.id
@@ -2678,15 +2632,9 @@ DOMAIN-SUFFIX,battlegroundsmobileindia.com
 DOMAIN-SUFFIX,mobilelegends.com
 DOMAIN-SUFFIX,moonton.com
 DOMAIN-SUFFIX,nfl.com
-DOMAIN-SUFFIX,riotgames.com
 DOMAIN-SUFFIX,riotcdn.net
-DOMAIN-SUFFIX,leagueoflegends.com
-DOMAIN-SUFFIX,valorant.com
 DOMAIN-SUFFIX,playvalorant.com
 DOMAIN-SUFFIX,playruneterra.com
-DOMAIN-SUFFIX,ubisoft.com
-DOMAIN-SUFFIX,ubi.com
-DOMAIN-SUFFIX,ubisoftconnect.com
 DOMAIN-SUFFIX,yahoofantasysports.com
 DOMAIN-SUFFIX,attio.com
 DOMAIN-SUFFIX,carta.com
@@ -3050,9 +2998,6 @@ DOMAIN-SUFFIX,zotero.org
 DOMAIN-SUFFIX,zbib.org
 DOMAIN-SUFFIX,pencil.evolus.vn
 DOMAIN-SUFFIX,net.coffee
-DOMAIN-SUFFIX,nintendo.com
-DOMAIN-SUFFIX,nintendo.net
-DOMAIN-SUFFIX,nintendo.co.jp
 DOMAIN-SUFFIX,nintendo-europe.com
 DOMAIN-SUFFIX,nintendo.co.uk
 DOMAIN-SUFFIX,nintendo.eu

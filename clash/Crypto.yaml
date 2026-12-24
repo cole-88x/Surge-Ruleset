@@ -369,3 +369,5 @@ payload:
   - 'DOMAIN-SUFFIX,ipfs.sintral.me'
   - 'DOMAIN-SUFFIX,privy.io'
   - 'DOMAIN-SUFFIX,nowpayments.io'
+  - 'DOMAIN-SUFFIX,bitcointalk.org'
+  - 'DOMAIN-SUFFIX,pokepay.cc'

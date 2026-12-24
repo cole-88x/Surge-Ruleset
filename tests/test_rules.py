@@ -100,6 +100,28 @@ class RulesetTestSuite(unittest.TestCase):
         for p in [ROOT / "README.md", ROOT / "manifest.json", ROOT / ".github" / "workflows" / "ci.yml"]:
             self.assertNotIn("Thoseyearsbrian", p.read_text(encoding="utf-8"))
 
+    def test_20261224_curated_updates_and_hygiene(self):
+        openai_text = (ROOT / "surge" / "OpenAI.list").read_text(encoding="utf-8")
+        for dom in ("t3.codes", "t3.chat", "cursor.sh", "cursor.com", "chatgpt.livekit.cloud", "windsurf.com", "modelcontextprotocol.io"):
+            self.assertIn(f"DOMAIN-SUFFIX,{dom}\n", openai_text)
+
+        china_text = (ROOT / "surge" / "China.list").read_text(encoding="utf-8")
+        for dom in ("115.com", "115cdn.com", "115cdn.net", "douban.com", "dongchedi.com"):
+            self.assertIn(f"DOMAIN-SUFFIX,{dom}\n", china_text)
+        for overseas in ("evernote.com", "evernoteusercontent.com", "icq.com"):
+            self.assertNotIn(f"DOMAIN-SUFFIX,{overseas}\n", china_text)
+
+        quarantine_text = (ROOT / "surge" / "Quarantine_Block.list").read_text(encoding="utf-8")
+        self.assertIn("DOMAIN-SUFFIX,polyfill.io\n", quarantine_text)
+
+        global_media_text = (ROOT / "surge" / "GlobalMedia.list").read_text(encoding="utf-8")
+        self.assertIn("DOMAIN-SUFFIX,dailymotion.com\n", global_media_text)
+        self.assertNotIn("DOMAIN-SUFFIX,hdslb.com\n", global_media_text)
+
+        github_text = (ROOT / "surge" / "GitHub.list").read_text(encoding="utf-8")
+        self.assertIn("DOMAIN-SUFFIX,github.ai\n", github_text)
+        self.assertNotIn("objects.githubusercontentusercontent.com", github_text)
+
 
 if __name__ == "__main__":
     unittest.main()

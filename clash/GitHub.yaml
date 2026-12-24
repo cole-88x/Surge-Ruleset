@@ -16,6 +16,6 @@ payload:
   - 'DOMAIN-SUFFIX,ghcr.io'
   - 'DOMAIN-SUFFIX,github.cloud.capriza.com'
   - 'DOMAIN-SUFFIX,github.io'
-  - 'DOMAIN-SUFFIX,objects.githubusercontentusercontent.com'
   - 'DOMAIN-SUFFIX,github.community'
   - 'DOMAIN-SUFFIX,thegithubshop.com'
+  - 'DOMAIN-SUFFIX,github.ai'
