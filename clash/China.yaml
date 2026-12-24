@@ -1,4 +1,4 @@
-# shuikezhang/Surge-Ruleset | Module: China (classical)
+# cole-88x/Surge-Ruleset | Module: China (classical)
 payload:
   - 'DOMAIN-SUFFIX,hit.edu.cn'
   - 'DOMAIN-SUFFIX,ihwrm.com'

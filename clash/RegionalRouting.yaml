@@ -1,4 +1,4 @@
-# shuikezhang/Surge-Ruleset | Module: RegionalRouting (classical)
+# cole-88x/Surge-Ruleset | Module: RegionalRouting (classical)
 payload:
   - 'DOMAIN-SUFFIX,kaspersky.com'
   - 'DOMAIN-SUFFIX,kaspersky-labs.com'

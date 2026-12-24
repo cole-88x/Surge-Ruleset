@@ -1,4 +1,4 @@
-# shuikezhang/Surge-Ruleset | Module: AdultDomain (domain)
+# cole-88x/Surge-Ruleset | Module: AdultDomain (domain)
 payload:
   - '+.adxxx.biz'
   - '+.adultforce.com'

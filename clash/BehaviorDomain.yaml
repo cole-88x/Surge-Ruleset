@@ -1,4 +1,4 @@
-# shuikezhang/Surge-Ruleset | Module: BehaviorDomain (classical)
+# cole-88x/Surge-Ruleset | Module: BehaviorDomain (classical)
 payload:
   - 'DOMAIN-SUFFIX,longcloud.weixin.com'
   - 'DOMAIN-SUFFIX,badjs.weixinbridge.com'

@@ -1,4 +1,4 @@
-# shuikezhang/Surge-Ruleset | Module: Scam_Block (domain)
+# cole-88x/Surge-Ruleset | Module: Scam_Block (domain)
 payload:
   - '+.epochtimes.com'
   - '+.theepochtimes.com'

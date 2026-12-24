@@ -1,4 +1,4 @@
-# shuikezhang/Surge-Ruleset | Module: AdDomain (classical)
+# cole-88x/Surge-Ruleset | Module: AdDomain (classical)
 payload:
   - 'DOMAIN-SUFFIX,ad.line.me'
   - 'DOMAIN-SUFFIX,conversionsapigateway.com'

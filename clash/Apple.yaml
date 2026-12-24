@@ -1,4 +1,4 @@
-# shuikezhang/Surge-Ruleset | Module: Apple (classical)
+# cole-88x/Surge-Ruleset | Module: Apple (classical)
 payload:
   - 'DOMAIN-SUFFIX,cp4.cloudflare.com'
   - 'DOMAIN-SUFFIX,apple.com'
