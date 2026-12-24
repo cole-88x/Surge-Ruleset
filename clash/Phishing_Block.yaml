@@ -1,4 +1,4 @@
-# shuikezhang/Surge-Ruleset | Module: Phishing_Block (classical)
+# cole-88x/Surge-Ruleset | Module: Phishing_Block (classical)
 payload:
   - 'DOMAIN-SUFFIX,jackadmin1.cn'
   - 'DOMAIN-SUFFIX,jackadmin2.cn'

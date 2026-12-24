@@ -1,4 +1,4 @@
-# shuikezhang/Surge-Ruleset | Module: Phishing_Block
+# cole-88x/Surge-Ruleset | Module: Phishing_Block
 DOMAIN-SUFFIX,jackadmin1.cn
 DOMAIN-SUFFIX,jackadmin2.cn
 DOMAIN-SUFFIX,jackadmin3.cn

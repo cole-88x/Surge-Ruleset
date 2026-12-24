@@ -1,4 +1,4 @@
-# shuikezhang/Surge-Ruleset | Module: GitHub (classical)
+# cole-88x/Surge-Ruleset | Module: GitHub (classical)
 payload:
   - 'DOMAIN-SUFFIX,github.com'
   - 'DOMAIN-SUFFIX,githubusercontent.com'

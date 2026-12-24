@@ -1,4 +1,4 @@
-# shuikezhang/Surge-Ruleset | Module: Botnet_Block (classical)
+# cole-88x/Surge-Ruleset | Module: Botnet_Block (classical)
 payload:
   - 'DOMAIN-SUFFIX,14emeliaterracewestroxburyma02132.su'
   - 'DOMAIN-SUFFIX,api.groksearch.net'

@@ -1,4 +1,4 @@
-# shuikezhang/Surge-Ruleset | Module: GamePlatforms (classical)
+# cole-88x/Surge-Ruleset | Module: GamePlatforms (classical)
 payload:
   - 'DOMAIN-SUFFIX,tencentgames.com'
   - 'DOMAIN-SUFFIX,igame.qq.com'

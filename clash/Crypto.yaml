@@ -1,4 +1,4 @@
-# shuikezhang/Surge-Ruleset | Module: Crypto (classical)
+# cole-88x/Surge-Ruleset | Module: Crypto (classical)
 payload:
   - 'DOMAIN-SUFFIX,binance.com'
   - 'DOMAIN-SUFFIX,binance.us'

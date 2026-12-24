@@ -1,4 +1,4 @@
-# shuikezhang/Surge-Ruleset | Module: Pegasus_Block (domain)
+# cole-88x/Surge-Ruleset | Module: Pegasus_Block (domain)
 payload:
   - '+.regularhours.net'
   - '+.123tramites.com'

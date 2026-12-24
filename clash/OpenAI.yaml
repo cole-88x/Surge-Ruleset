@@ -1,4 +1,4 @@
-# shuikezhang/Surge-Ruleset | Module: OpenAI (classical)
+# cole-88x/Surge-Ruleset | Module: OpenAI (classical)
 payload:
   - 'DOMAIN-SUFFIX,openai.com'
   - 'DOMAIN-SUFFIX,chatgpt.com'

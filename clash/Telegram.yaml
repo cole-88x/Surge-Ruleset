@@ -1,4 +1,4 @@
-# shuikezhang/Surge-Ruleset | Module: Telegram (classical)
+# cole-88x/Surge-Ruleset | Module: Telegram (classical)
 payload:
   - 'DOMAIN-SUFFIX,telegram.org'
   - 'DOMAIN-SUFFIX,t.me'

@@ -1,4 +1,4 @@
-# shuikezhang/Surge-Ruleset | Module: GitHub (domain)
+# cole-88x/Surge-Ruleset | Module: GitHub (domain)
 payload:
   - '+.github.com'
   - '+.githubusercontent.com'

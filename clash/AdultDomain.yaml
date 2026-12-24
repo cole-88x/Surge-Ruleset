@@ -1,4 +1,4 @@
-# shuikezhang/Surge-Ruleset | Module: AdultDomain (classical)
+# cole-88x/Surge-Ruleset | Module: AdultDomain (classical)
 payload:
   - 'DOMAIN-SUFFIX,adxxx.biz'
   - 'DOMAIN-SUFFIX,adultforce.com'

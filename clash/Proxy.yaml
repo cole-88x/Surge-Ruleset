@@ -1,4 +1,4 @@
-# shuikezhang/Surge-Ruleset | Module: Proxy (classical)
+# cole-88x/Surge-Ruleset | Module: Proxy (classical)
 payload:
   - 'DOMAIN-SUFFIX,mit.edu'
   - 'DOMAIN-SUFFIX,imperial.ac.uk'

@@ -114,7 +114,7 @@ def write_outputs(repo_root: pathlib.Path, module_name: str, entries: list[tuple
     for d in (surge_dir, surge_ds_dir, clash_dir, clash_dom_dir):
         d.mkdir(parents=True, exist_ok=True)
 
-    header = [f"# shuikezhang/Surge-Ruleset | Module: {module_name}"]
+    header = [f"# cole-88x/Surge-Ruleset | Module: {module_name}"]
 
     # 1. Surge RULE-SET (.list)
     surge_lines = list(header)
@@ -127,7 +127,7 @@ def write_outputs(repo_root: pathlib.Path, module_name: str, entries: list[tuple
 
     # 2. Clash/Mihomo classical (.yaml)
     clash_lines = [
-        f"# shuikezhang/Surge-Ruleset | Module: {module_name} (classical)",
+        f"# cole-88x/Surge-Ruleset | Module: {module_name} (classical)",
         "payload:",
     ]
     clash_count = 0
@@ -148,7 +148,7 @@ def write_outputs(repo_root: pathlib.Path, module_name: str, entries: list[tuple
     if pure_domain:
         ds_lines = list(header)
         cd_lines = [
-            f"# shuikezhang/Surge-Ruleset | Module: {module_name} (domain)",
+            f"# cole-88x/Surge-Ruleset | Module: {module_name} (domain)",
             "payload:",
         ]
         for rtype, val in entries:
@@ -195,7 +195,7 @@ def verify_outputs(repo_root: pathlib.Path, stats: dict[str, dict]) -> None:
 
 def build_readme(repo_root: pathlib.Path, stats: dict[str, dict]) -> None:
     rows = []
-    base = "https://raw.githubusercontent.com/shuikezhang/Surge-Ruleset/main"
+    base = "https://raw.githubusercontent.com/cole-88x/Surge-Ruleset/main"
     for name in sorted(stats.keys()):
         st = stats[name]
         s_url = f"[surge/{name}.list]({base}/surge/{name}.list)"

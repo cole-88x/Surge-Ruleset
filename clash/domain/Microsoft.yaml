@@ -1,4 +1,4 @@
-# shuikezhang/Surge-Ruleset | Module: Microsoft (domain)
+# cole-88x/Surge-Ruleset | Module: Microsoft (domain)
 payload:
   - '+.vscode-cdn.net'
   - '+.gallery.vsassets.io'

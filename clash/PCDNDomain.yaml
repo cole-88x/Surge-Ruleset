@@ -1,4 +1,4 @@
-# shuikezhang/Surge-Ruleset | Module: PCDNDomain (classical)
+# cole-88x/Surge-Ruleset | Module: PCDNDomain (classical)
 payload:
   - 'DOMAIN-SUFFIX,mcdn.bilivideo.cn'
   - 'DOMAIN-SUFFIX,mcdn.bilivideo.com'

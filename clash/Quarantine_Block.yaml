@@ -1,4 +1,4 @@
-# shuikezhang/Surge-Ruleset | Module: Quarantine_Block (classical)
+# cole-88x/Surge-Ruleset | Module: Quarantine_Block (classical)
 payload:
   - 'DOMAIN-SUFFIX,squarerefresh.xyz'
   - 'DOMAIN-SUFFIX,ahdohpiechei.com'

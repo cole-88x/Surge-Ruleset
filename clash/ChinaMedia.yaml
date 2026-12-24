@@ -1,4 +1,4 @@
-# shuikezhang/Surge-Ruleset | Module: ChinaMedia (classical)
+# cole-88x/Surge-Ruleset | Module: ChinaMedia (classical)
 payload:
   - 'DOMAIN-SUFFIX,douyin.com'
   - 'DOMAIN-SUFFIX,iesdouyin.com'
