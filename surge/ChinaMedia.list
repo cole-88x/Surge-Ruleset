@@ -57,7 +57,6 @@ DOMAIN-SUFFIX,zjcdn.com
 DOMAIN-SUFFIX,feelgood.cn
 DOMAIN-SUFFIX,bytemaimg.com
 DOMAIN-SUFFIX,lf26-stark-cdn.bdgp.cc
-DOMAIN-SUFFIX,lf3-developer.bytemastatic.com
 DOMAIN-SUFFIX,lf-ad-growth.byteadverts.com
 IP-CIDR,1.81.2.170/32,no-resolve
 IP-CIDR,1.193.215.153/32,no-resolve
@@ -1112,3 +1111,7 @@ DOMAIN-SUFFIX,pdnews.cn
 DOMAIN-SUFFIX,shobserver.com
 DOMAIN-SUFFIX,rmny.tech
 DOMAIN-SUFFIX,cuepa.cn
+DOMAIN-SUFFIX,baike.com
+DOMAIN-SUFFIX,doupay.com
+DOMAIN-SUFFIX,bytegeckoext.com
+DOMAIN-SUFFIX,bytemastatic.com

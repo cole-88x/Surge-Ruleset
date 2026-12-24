@@ -28,7 +28,6 @@ DOMAIN-SUFFIX,cdn-apple-mapkit.com
 DOMAIN-SUFFIX,mesu.apple.com.edgesuite.net
 DOMAIN-SUFFIX,icons.axm-usercontent-apple.com
 DOMAIN-SUFFIX,ampaeservices.com
-DOMAIN-SUFFIX,amp.shazam.com
 DOMAIN-SUFFIX,swcdn.apple.com.edgesuite.net
 DOMAIN-SUFFIX,appleworldwidedeveloper.hb-api.omtrdc.net
 DOMAIN-SUFFIX,appleworldwidedeveloper.sc.omtrdc.net
@@ -52,3 +51,6 @@ DOMAIN-SUFFIX,ohttp-relay1.fastly-edge.com
 DOMAIN-SUFFIX,apple-relay.cloudflare.com
 IP-CIDR,17.253.145.10/32,no-resolve
 IP-CIDR,17.253.150.10/32,no-resolve
+DOMAIN-SUFFIX,apple-relay.akamaized.net
+DOMAIN-SUFFIX,apple.co
+DOMAIN-SUFFIX,shazam.com

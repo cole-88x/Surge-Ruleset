@@ -2,9 +2,9 @@
   "module_count": 26,
   "modules": {
     "AdDomain": {
-      "clash_classical_rules": 373,
+      "clash_classical_rules": 385,
       "pure_domain_set": true,
-      "surge_rules": 373
+      "surge_rules": 385
     },
     "AdultDomain": {
       "clash_classical_rules": 17420,
@@ -12,9 +12,9 @@
       "surge_rules": 17420
     },
     "Apple": {
-      "clash_classical_rules": 53,
+      "clash_classical_rules": 55,
       "pure_domain_set": false,
-      "surge_rules": 53
+      "surge_rules": 55
     },
     "Backdoor_Block": {
       "clash_classical_rules": 75,
@@ -32,19 +32,19 @@
       "surge_rules": 29
     },
     "China": {
-      "clash_classical_rules": 1056,
+      "clash_classical_rules": 1100,
       "pure_domain_set": false,
-      "surge_rules": 1056
+      "surge_rules": 1100
     },
     "ChinaMedia": {
-      "clash_classical_rules": 1113,
+      "clash_classical_rules": 1116,
       "pure_domain_set": false,
-      "surge_rules": 1113
+      "surge_rules": 1116
     },
     "Crypto": {
-      "clash_classical_rules": 369,
+      "clash_classical_rules": 371,
       "pure_domain_set": false,
-      "surge_rules": 369
+      "surge_rules": 371
     },
     "GamePlatforms": {
       "clash_classical_rules": 120,
@@ -57,14 +57,14 @@
       "surge_rules": 19
     },
     "GlobalMedia": {
-      "clash_classical_rules": 122,
+      "clash_classical_rules": 124,
       "pure_domain_set": false,
-      "surge_rules": 122
+      "surge_rules": 124
     },
     "Google": {
-      "clash_classical_rules": 122,
+      "clash_classical_rules": 104,
       "pure_domain_set": false,
-      "surge_rules": 122
+      "surge_rules": 104
     },
     "Lan": {
       "clash_classical_rules": 28,
@@ -82,9 +82,9 @@
       "surge_rules": 74
     },
     "OpenAI": {
-      "clash_classical_rules": 190,
+      "clash_classical_rules": 226,
       "pure_domain_set": false,
-      "surge_rules": 191
+      "surge_rules": 227
     },
     "PCDNDomain": {
       "clash_classical_rules": 38,
@@ -102,14 +102,14 @@
       "surge_rules": 110
     },
     "Proxy": {
-      "clash_classical_rules": 3093,
+      "clash_classical_rules": 3038,
       "pure_domain_set": false,
-      "surge_rules": 3093
+      "surge_rules": 3038
     },
     "Quarantine_Block": {
-      "clash_classical_rules": 5,
+      "clash_classical_rules": 6,
       "pure_domain_set": false,
-      "surge_rules": 5
+      "surge_rules": 6
     },
     "RegionalRouting": {
       "clash_classical_rules": 17,
