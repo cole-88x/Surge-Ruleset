@@ -18,6 +18,7 @@ CRITICAL_SAFE_DOMAINS = [
     "github.com", "raw.githubusercontent.com", "cloudflare.com",
     "workers.dev", "pages.dev", "vercel.app", "amazonaws.com", "cloudfront.net",
     "apple.com", "icloud.com", "qq.com", "weixin.qq.com", "bilibili.com", "hdslb.com",
+    "abchina.com.cn", "unionpay.com", "cfca.com.cn",
     "dmm.co.jp", "openai.com", "anthropic.com", "claude.ai", "google.com", "googleapis.com",
 ]
 
@@ -121,6 +122,16 @@ class RulesetTestSuite(unittest.TestCase):
         github_text = (ROOT / "surge" / "GitHub.list").read_text(encoding="utf-8")
         self.assertIn("DOMAIN-SUFFIX,github.ai\n", github_text)
         self.assertNotIn("objects.githubusercontentusercontent.com", github_text)
+
+    def test_20261225_bank_direct_domains(self):
+        china_text = (ROOT / "surge" / "China.list").read_text(encoding="utf-8")
+        for dom in (
+            "abchina.com", "abchina.com.cn", "abchina.net", "95599.cn",
+            "unionpay.com", "cfca.com.cn", "95588.com", "ccb.cn", "95533.com",
+            "bankofchina.com", "95566.cn", "bankcomm.cn", "95559.com.cn",
+            "95555.com", "psbc.com.cn", "95580.com",
+        ):
+            self.assertIn(f"DOMAIN-SUFFIX,{dom}\n", china_text)
 
 
 if __name__ == "__main__":
