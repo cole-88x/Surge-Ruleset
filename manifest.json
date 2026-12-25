@@ -32,9 +32,9 @@
       "surge_rules": 29
     },
     "China": {
-      "clash_classical_rules": 1100,
+      "clash_classical_rules": 1110,
       "pure_domain_set": false,
-      "surge_rules": 1100
+      "surge_rules": 1110
     },
     "ChinaMedia": {
       "clash_classical_rules": 1116,
